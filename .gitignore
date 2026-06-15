@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+private.pem
+public.pem
+
+encrypted.enc
+decrypted.txt
